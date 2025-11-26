@@ -198,6 +198,8 @@ function App() {
             <div style={{width: '120px', height: '120px', borderRadius: '50%', background: 'conic-gradient(var(--accent) 85%, var(--bg-main) 0)', margin: '0 auto', position: 'relative', display:'flex', alignItems:'center', justifyContent:'center'}}>
                 <div style={{width:'80%', height:'80%', background:'var(--bg-input)', borderRadius:'50%', display:'flex', alignItems:'center', justifyContent:'center'}}>
                     <span style={{fontSize:'1.8rem', fontWeight:'bold'}}>85%</span>
+
+                  // แก้ข้อมูลจาก pain text
                 </div>
             </div>
             <p className="text-sm" style={{marginTop:'15px'}}>Overall Performance</p>
